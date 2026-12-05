@@ -77,7 +77,7 @@ Windows 8 / Windows Server 2012 or later (Windows 10, 11, Server 2016, 2019, 202
 
 - [Change network from Public to Private - Windows 10, 11 and Server 2016-2025](https://coinetic.io/network-profile-public) - the guide these tools belong to
 - [How to manage Windows Firewall: rules, backup, reset and audit](https://coinetic.io/manage-windows-firewall) and the matching [Windows Firewall manager tools](https://github.com/Coinetic-AI-Security/windows-firewall-manager)
-- [Windows Server hardening checklist](https://coinetic.io/windows-server-hardening-checklist) and the matching [hardening check script](https://github.com/Coinetic-AI-Security/windows-hardening-tools)
+- [Windows Server hardening checklist](https://coinetic.io/windows-server-hardening-checklist)
 
 ## Keep the profile locked automatically
 
